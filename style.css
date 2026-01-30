@@ -76,3 +76,11 @@ footer {
   padding: 15px;
   font-size: 14px;
 }
+
+.page-header {
+  background: #1e3c72;
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+}
+
